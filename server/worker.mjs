@@ -42,7 +42,7 @@ async function hashRequester(request, secret) {
   const ip = request.headers.get("CF-Connecting-IP") || request.headers.get("x-forwarded-for") || "local"
   const key = await crypto.subtle.importKey(
     "raw",
-    new TextEncoder().encode(secret || "ohmyshop-dev-key"),
+    new TextEncoder().encode(secret || "lanah-dev-key"),
     { name: "HMAC", hash: "SHA-256" },
     false,
     ["sign"]
@@ -153,7 +153,7 @@ export default {
         reviewsEndpoint: env.ENABLE_CATALOG === "true" ? "/api/reviews" : "",
         feedbackEndpoint: env.ENABLE_SUBMISSIONS === "true" ? "/api/feedback" : ""
       }
-      return new Response(`window.OHMYSHOP_CONFIG = Object.freeze(${JSON.stringify(cfg)});\n`, {
+      return new Response(`window.LANAH_CONFIG = Object.freeze(${JSON.stringify(cfg)});\n`, {
         headers: {
           "Content-Type": "application/javascript; charset=utf-8",
           "Cache-Control": "public, max-age=30",

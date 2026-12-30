@@ -1,9 +1,9 @@
 {
-  "name": "ohmyshop — Handpicked Statement Jewellery",
-  "short_name": "ohmyshop",
-  "description": "Curated, limited-run statement jewellery handpicked for everyday confidence and celebrations.",
+  "name": "Lanah Jewels — Anti-Tarnish Jewellery",
+  "short_name": "Lanah Jewels",
+  "description": "Everyday sparkle from Calicut, Kerala. Anti-tarnish stainless steel jewellery — lightweight, long lasting, affordable and aesthetic.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FAF8F5",
-  "theme_color": "#1E1815"
+  "background_color": "#FDF8F2",
+  "theme_color": "#2C2117"
 }

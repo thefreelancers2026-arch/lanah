@@ -1,4 +1,4 @@
-// ohmyshop shared UI chrome: sticky header, mobile drawer, scroll spy, toast & year.
+// Lanah Jewels shared UI chrome: sticky header, mobile drawer, scroll spy, toast & year.
 (() => {
   const header = document.getElementById("navbar");
   const isCatalog = document.body.classList.contains("catalog-page");
@@ -50,7 +50,7 @@
 
   // Toast helper
   let toastTimer = 0;
-  window.OHMYSHOP_TOAST = (msg) => {
+  window.LANAH_TOAST = (msg) => {
     const el = document.getElementById("toast");
     if (!el) return;
     el.textContent = msg;

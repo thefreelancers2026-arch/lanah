@@ -1,9 +1,9 @@
 "use client"
 
-// Prism Comet Preloader — customized for ohmyshop (handpicked statement jewellery).
+// Prism Comet Preloader — customized for Lanah Jewels (anti-tarnish stainless steel jewellery).
 // Continuous single-shader WebGL coordinate rig (cartesian -> fan -> ring -> cone -> comet)
-// tuned to a luxury obsidian-espresso, burnished brass, molten gold, and champagne-pearl palette.
-// Strictly uses ohmyshop's 2 font families: Cormorant Garamond + Plus Jakarta Sans.
+// tuned to Lanah's warm bronze-espresso, burnished gold, blush champagne, and luminous sparkle palette.
+// Strictly uses Lanah Jewels' 2 font families: Cormorant Garamond + Plus Jakarta Sans.
 
 import * as React from "react"
 
@@ -38,20 +38,20 @@ export interface PrismCometPreloaderProps {
 }
 
 const DEFAULT_PALETTE: PrismCometPalette = {
-  background: "#140F0D",
-  blue: "#5A3E2B",
-  violet: "#8C6B4A",
-  magenta: "#C79A63",
-  cyan: "#EBD9BE",
-  gold: "#F6D28B",
+  background: "#1C140E",
+  blue: "#694A2A",
+  violet: "#A37934",
+  magenta: "#D4A956",
+  cyan: "#F3DFC1",
+  gold: "#F8DA94",
 }
 
 const DEFAULT_PASSES = [
-  "Curating light",
-  "Shaping silhouette",
-  "Forging lustre",
-  "Setting the star",
-  "ohmyshop",
+  "Everyday sparkle",
+  "Anti-tarnish steel",
+  "Lightweight comfort",
+  "Long lasting shine",
+  "Lanah Jewels",
 ]
 
 const DISPLAY_STACK = "'Cormorant Garamond', Georgia, serif"
@@ -468,7 +468,7 @@ const PCP_CSS = `
   inset: 0;
   z-index: 10;
   background: var(--pcp-bg);
-  color: #FAF8F5;
+  color: #FDF8F2;
   font-family: var(--pcp-body);
   cursor: pointer;
   outline: none;
@@ -482,7 +482,7 @@ const PCP_CSS = `
   opacity: 0;
   transition: opacity 0.45s ease 0.65s;
 }
-.pcp-gate:focus-visible .pcp-frame { box-shadow: inset 0 0 0 1px rgba(235, 217, 190, 0.5); }
+.pcp-gate:focus-visible .pcp-frame { box-shadow: inset 0 0 0 1px rgba(243, 223, 193, 0.5); }
 .pcp-layer, .pcp-canvas {
   position: absolute;
   inset: 0;
@@ -509,7 +509,7 @@ const PCP_CSS = `
   width: calc(var(--pcp-u) * 0.55);
   height: calc(var(--pcp-u) * 0.55);
   margin: calc(var(--pcp-u) * -0.275) 0 0 calc(var(--pcp-u) * -0.275);
-  fill: #FAF8F5;
+  fill: #FDF8F2;
   filter: drop-shadow(0 0 calc(var(--pcp-u) * 0.03) var(--pcp-magenta)) drop-shadow(0 0 calc(var(--pcp-u) * 0.08) var(--pcp-cyan));
   transform: scale(calc(0.08 + var(--pcp-p) * 0.25));
   transition: transform 1.2s cubic-bezier(0.5, 0, 0.1, 1);
@@ -518,8 +518,8 @@ const PCP_CSS = `
 
 .pcp-grid {
   background-image:
-    linear-gradient(rgba(235, 217, 190, 0.065) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(235, 217, 190, 0.065) 1px, transparent 1px);
+    linear-gradient(rgba(243, 223, 193, 0.065) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(243, 223, 193, 0.065) 1px, transparent 1px);
   background-size: calc(var(--pcp-u) * 0.07) calc(var(--pcp-u) * 0.07);
   background-position: 50% 50%;
   mix-blend-mode: screen;
@@ -534,7 +534,7 @@ const PCP_CSS = `
   left: 0;
   right: 0;
   height: calc(var(--pcp-u) * 0.052);
-  background: #0B0807;
+  background: #140E0A;
   pointer-events: none;
   transition: transform 0.85s cubic-bezier(0.7, 0, 0.2, 1);
 }
@@ -564,12 +564,12 @@ const PCP_CSS = `
   letter-spacing: -0.02em;
   font-variant-numeric: lining-nums tabular-nums;
   margin: 0;
-  color: #FAF8F5;
-  text-shadow: -1px 0 rgba(235, 217, 190, 0.45), 1px 0 rgba(199, 154, 99, 0.55);
+  color: #FDF8F2;
+  text-shadow: -1px 0 rgba(243, 223, 193, 0.45), 1px 0 rgba(212, 169, 86, 0.55);
 }
-.pcp-count small { font-family: var(--pcp-body); font-size: 0.26em; letter-spacing: 0.14em; margin-left: 0.35em; vertical-align: top; color: #EBD9BE; }
+.pcp-count small { font-family: var(--pcp-body); font-size: 0.26em; letter-spacing: 0.14em; margin-left: 0.35em; vertical-align: top; color: #F3DFC1; }
 .pcp-segs { display: flex; gap: 5px; margin-top: 12px; width: clamp(128px, calc(var(--pcp-u) * 0.34), 260px); }
-.pcp-seg { position: relative; flex: 1; height: 2px; background: rgba(235, 217, 190, 0.18); overflow: hidden; }
+.pcp-seg { position: relative; flex: 1; height: 2px; background: rgba(243, 223, 193, 0.18); overflow: hidden; }
 .pcp-seg::after {
   content: "";
   position: absolute;
@@ -584,9 +584,9 @@ const PCP_CSS = `
   top: 18px;
   right: 18px;
   z-index: 20;
-  border: 1px solid rgba(235, 217, 190, 0.34);
-  background: rgba(20, 15, 13, 0.55);
-  color: #EBD9BE;
+  border: 1px solid rgba(243, 223, 193, 0.34);
+  background: rgba(28, 20, 14, 0.58);
+  color: #F3DFC1;
   font-family: var(--pcp-body);
   font-size: 11px;
   font-weight: 500;
@@ -599,7 +599,7 @@ const PCP_CSS = `
   backdrop-filter: blur(8px);
   transition: background 0.2s, border-color 0.2s, opacity 0.4s;
 }
-.pcp-skip:hover { background: rgba(235, 217, 190, 0.14); border-color: #EBD9BE; }
+.pcp-skip:hover { background: rgba(243, 223, 193, 0.15); border-color: #F3DFC1; }
 .pcp-root[data-phase="lift"] .pcp-skip { opacity: 0; pointer-events: none; }
 
 .pcp-title {
@@ -622,7 +622,7 @@ const PCP_CSS = `
   text-transform: uppercase;
   line-height: 1;
   white-space: nowrap;
-  color: #FAF8F5;
+  color: #FDF8F2;
 }
 .pcp-letter {
   display: inline-block;
@@ -630,9 +630,9 @@ const PCP_CSS = `
   filter: blur(12px);
   transform: translateY(0.32em) scale(1.3);
   text-shadow:
-    -0.03em 0 rgba(235, 217, 190, 0.65),
-    0.03em 0 rgba(199, 154, 99, 0.7),
-    0 0 0.45em rgba(140, 107, 74, 0.6);
+    -0.03em 0 rgba(243, 223, 193, 0.65),
+    0.03em 0 rgba(212, 169, 86, 0.72),
+    0 0 0.45em rgba(163, 121, 52, 0.62);
   transition: opacity 0.8s ease, filter 0.95s ease, transform 1.1s cubic-bezier(0.15, 0.8, 0.15, 1);
 }
 .pcp-root[data-phase="reveal"] .pcp-letter, .pcp-root[data-phase="lift"] .pcp-letter {
@@ -647,11 +647,11 @@ const PCP_CSS = `
   letter-spacing: 0.34em;
   text-indent: 0.34em;
   text-transform: uppercase;
-  color: rgba(235, 217, 190, 0.86);
+  color: rgba(243, 223, 193, 0.86);
   opacity: 0;
   transition: opacity 0.75s ease 0.4s, letter-spacing 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.35s;
 }
-.pcp-hint { margin-top: 10px; color: rgba(235, 217, 190, 0.56); transition-delay: 0.7s; font-size: 10px; }
+.pcp-hint { margin-top: 10px; color: rgba(243, 223, 193, 0.56); transition-delay: 0.7s; font-size: 10px; }
 .pcp-root[data-phase="reveal"] .pcp-caption { opacity: 1; letter-spacing: 0.4em; }
 .pcp-root[data-phase="reveal"] .pcp-hint { opacity: 1; animation: pcp-breathe 2.2s ease-in-out 1.4s infinite; }
 
@@ -680,8 +680,8 @@ export default function PrismCometPreloader({
   loop = false,
   progress,
   durationMs = 2600,
-  word = "OHMYSHOP",
-  caption = "Handpicked statement jewellery",
+  word = "LANAH",
+  caption = "Anti-tarnish stainless steel jewellery",
   passes = DEFAULT_PASSES,
   palette,
   intensity = 1.05,

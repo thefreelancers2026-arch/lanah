@@ -64,7 +64,7 @@ async function handleApi(req, res, url) {
   }
   if (p === "/api/requests" && req.method === "POST") {
     const body = await readJson(req)
-    const ref = "OMS-" + crypto.randomBytes(3).toString("hex").toUpperCase()
+    const ref = "LNJ-" + crypto.randomBytes(3).toString("hex").toUpperCase()
     const row = {
       id: crypto.randomUUID(),
       reference: ref,
@@ -202,7 +202,7 @@ const server = http.createServer(async (req, res) => {
 })
 
 server.listen(PORT, "127.0.0.1", () => {
-  console.log(`ohmyshop local preview running at http://127.0.0.1:${PORT}`)
+  console.log(`Lanah Jewels local preview running at http://127.0.0.1:${PORT}`)
   console.log(`Storefront: http://127.0.0.1:${PORT}/`)
   console.log(`Collection: http://127.0.0.1:${PORT}/products.html`)
   console.log(`Admin:      http://127.0.0.1:${PORT}/admin.html`)

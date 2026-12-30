@@ -3,7 +3,7 @@ import { PUBLIC_SITE, escapeHtml, absoluteUrl } from "./public-site.mjs"
 const CATEGORY_LABELS = {
   earrings: "Earrings",
   necklaces: "Necklaces & Chokers",
-  bangles: "Bangles & Bracelets",
+  bangles: "Bracelets & Bangles",
   rings: "Rings",
   bridal: "Bridal & Sets",
   hair: "Hair & Body Pieces"
@@ -47,7 +47,8 @@ export function renderProductPage(product, origin = PUBLIC_SITE.origin) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FAF8F5">
+  <meta name="theme-color" content="#FDF8F2">
+  <link rel="icon" type="image/svg+xml" href="/images/optimized/lanah-mark.svg">
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(product.description)}">
   <link rel="canonical" href="${escapeHtml(canonical)}">
@@ -61,13 +62,17 @@ export function renderProductPage(product, origin = PUBLIC_SITE.origin) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/hero.css">
   <link rel="stylesheet" href="/piece-page.css">
   <script type="application/ld+json">${jsonLd}</script>
 </head>
 <body class="catalog-page">
   <header class="site-header is-scrolled">
     <div class="header-inner wrap">
-      <a class="hero-brand" href="/"><span>OHMYSHOP<span>STATEMENT JEWELLERY</span></span></a>
+      <a class="hero-brand" href="/" aria-label="Lanah Jewels home">
+        <img class="hero-logo" src="/images/optimized/lanah-mark.svg" alt="" width="40" height="40" aria-hidden="true">
+        <span>Lanah<span>JEWELS · ANTI-TARNISH</span></span>
+      </a>
       <nav class="desktop-nav" aria-label="Main navigation">
         <a href="/#home">Home</a>
         <a href="/products" class="is-active">Collection</a>

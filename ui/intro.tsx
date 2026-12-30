@@ -16,8 +16,8 @@ if (mount && !location.hash && !reduced && navType !== "back_forward") {
   const root = createRoot(mount)
   root.render(
     <PrismCometPreloader
-      word="OHMYSHOP"
-      caption="Handpicked statement jewellery"
+      word="LANAH"
+      caption="Anti-tarnish stainless steel jewellery"
       durationMs={2600}
       onComplete={() => {
         root.unmount()

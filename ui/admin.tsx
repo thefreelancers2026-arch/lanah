@@ -53,7 +53,7 @@ const inr = (n: number) => "₹" + Math.round(Number(n) || 0).toLocaleString("en
 const slugify = (s: string) =>
   "product-" + s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60)
 
-const getConfig = () => (window as unknown as { OHMYSHOP_CONFIG?: Record<string, string> }).OHMYSHOP_CONFIG || {}
+const getConfig = () => (window as unknown as { LANAH_CONFIG?: Record<string, string> }).LANAH_CONFIG || {}
 
 function createSupabase(): SupabaseClient | null {
   const cfg = getConfig()
@@ -277,7 +277,7 @@ function AdminApp() {
         ...editingProduct,
         id,
         name: editingProduct.name.trim(),
-        alt: editingProduct.alt.trim() || `${editingProduct.name.trim()} by ohmyshop`,
+        alt: editingProduct.alt.trim() || `${editingProduct.name.trim()} by Lanah Jewels`,
         image: imageUrl,
         thumbnail: thumbUrl,
         size_options: sizes,
@@ -490,7 +490,7 @@ function AdminApp() {
     const blob = new Blob([csv], { type: "text/csv;charset=utf-8" })
     const a = document.createElement("a")
     a.href = URL.createObjectURL(blob)
-    a.download = `ohmyshop-sales-${new Date().toISOString().slice(0, 10)}.csv`
+    a.download = `lanah-jewels-sales-${new Date().toISOString().slice(0, 10)}.csv`
     a.click()
     URL.revokeObjectURL(a.href)
   }
@@ -593,9 +593,9 @@ function AdminApp() {
     return (
       <div className="adm-auth-shell">
         <form className="adm-auth-card" onSubmit={signIn}>
-          <div className="adm-brand">OHMYSHOP<span>Admin Studio</span></div>
+          <div className="adm-brand"><img src="images/optimized/lanah-mark.svg" alt="" width="36" height="36" /><div>Lanah<span>Admin Studio</span></div></div>
           <h1>Sign in</h1>
-          <p>Manage ohmyshop products, enquiries, sales, and reviews.</p>
+          <p>Manage Lanah Jewels products, enquiries, sales, and reviews.</p>
           {authError && <div className="adm-notice is-error">{authError}</div>}
           <div className="adm-field">
             <label htmlFor="adm-email">Email</label>
@@ -617,7 +617,7 @@ function AdminApp() {
     <div className="adm-shell">
       <header className="adm-header">
         <div className="adm-header-inner">
-          <div className="adm-brand">OHMYSHOP<span>Products &amp; Sales</span></div>
+          <div className="adm-brand"><img src="images/optimized/lanah-mark.svg" alt="" width="36" height="36" /><div>Lanah<span>Products &amp; Sales</span></div></div>
           <nav className="adm-tabs" aria-label="Admin sections">
             <button type="button" className={`adm-tab ${tab === "products" ? "is-active" : ""}`} onClick={() => setTab("products")}>
               <Package size={15} /> Products <span className="adm-badge">{products.length}</span>
@@ -1051,7 +1051,7 @@ function AdminApp() {
               </div>
               {editingSale.items.map((item, idx) => (
                 <div className="adm-sale-row" key={idx}>
-                  <input className="adm-input" placeholder="Piece name" list="oms-product-names" value={item.name} onChange={e => {
+                  <input className="adm-input" placeholder="Piece name" list="lnj-product-names" value={item.name} onChange={e => {
                     const matched = products.find(p => p.name === e.target.value)
                     const next = [...editingSale.items]
                     next[idx] = { ...item, name: e.target.value, productId: matched?.id || "", unitPrice: matched?.price || item.unitPrice }
@@ -1073,7 +1073,7 @@ function AdminApp() {
                   })}><Trash2 size={13} /></button>
                 </div>
               ))}
-              <datalist id="oms-product-names">
+              <datalist id="lnj-product-names">
                 {products.map(p => <option key={p.id} value={p.name} />)}
               </datalist>
             </div>

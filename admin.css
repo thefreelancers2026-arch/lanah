@@ -1,16 +1,16 @@
-/* ohmyshop Admin Studio — minimal editorial workspace (Products & Sales only).
+/* Lanah Jewels Admin Studio — blush champagne & burnished gold workspace.
    Strictly 2 fonts: Cormorant Garamond + Plus Jakarta Sans. */
 :root{
-  --canvas:#FAF8F5;
-  --surface:#F1ECE4;
-  --surface-deep:#E6DDD1;
+  --canvas:#FDF8F2;
+  --surface:#F8E9D8;
+  --surface-deep:#EFD9C1;
   --white:#FFFFFF;
-  --ink:#1E1815;
-  --umber:#3A2F29;
-  --body:#5C4F46;
-  --muted:#78695E;
-  --line:#D8CEC1;
-  --accent:#8C6B4A;
+  --ink:#2C2117;
+  --umber:#433223;
+  --body:#5C4A3A;
+  --muted:#7B6550;
+  --line:#E2CEB4;
+  --accent:#A37934;
   --ok:#2B593F;
   --ok-bg:#E6F0EA;
   --warn:#7B5317;
@@ -30,13 +30,14 @@ img{display:block;max-width:100%}
 
 .adm-auth-shell{min-height:100dvh;display:grid;place-items:center;padding:24px}
 .adm-auth-card{width:min(420px,100%);background:var(--white);border:1px solid var(--line);border-radius:16px;padding:36px 32px}
-.adm-brand{font-family:var(--font-display);font-size:28px;font-weight:600;letter-spacing:.05em;line-height:1}
-.adm-brand span{display:block;font-family:var(--font-body);font-size:10px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--accent);margin-top:6px}
+.adm-brand{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-size:26px;font-weight:600;letter-spacing:.05em;line-height:1;color:var(--accent)}
+.adm-brand img{width:36px;height:36px;flex:none}
+.adm-brand span{display:block;font-family:var(--font-body);font-size:9px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:4px}
 .adm-auth-card h1{font-family:var(--font-display);font-size:32px;font-weight:500;margin:22px 0 6px}
 .adm-auth-card p{font-size:13px;color:var(--body);margin:0 0 22px}
 
 .adm-shell{min-height:100dvh;display:flex;flex-direction:column}
-.adm-header{position:sticky;top:0;z-index:20;background:rgba(250,248,245,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.adm-header{position:sticky;top:0;z-index:20;background:rgba(253,248,242,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .adm-header-inner{max-width:1360px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .adm-tabs{display:flex;gap:6px;flex-wrap:wrap}
 .adm-tab{padding:9px 15px;border-radius:999px;font-size:13px;font-weight:500;color:var(--body);display:inline-flex;align-items:center;gap:7px;transition:background .15s,color .15s}

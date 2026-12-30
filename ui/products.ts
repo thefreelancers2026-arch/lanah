@@ -26,7 +26,7 @@ export type Product = {
 export const CATEGORY_LABELS: Record<string, string> = {
   earrings: "Earrings",
   necklaces: "Necklaces & Chokers",
-  bangles: "Bangles & Bracelets",
+  bangles: "Bracelets & Bangles",
   rings: "Rings",
   bridal: "Bridal & Sets",
   hair: "Hair & Body Pieces"

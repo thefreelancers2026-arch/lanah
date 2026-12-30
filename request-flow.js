@@ -1,4 +1,4 @@
-// ohmyshop multi-piece order / bulk enquiry dialog.
+// Lanah Jewels multi-piece order / bulk enquiry dialog.
 (() => {
   const esc = (s) => String(s ?? "")
     .replace(/&/g, "&amp;").replace(/</g, "&lt;")
@@ -8,8 +8,8 @@
   let retryKey = "";
   let retryPayload = "";
 
-  const getProducts = () => Array.isArray(window.OHMYSHOP_CATALOG?.products)
-    ? window.OHMYSHOP_CATALOG.products.filter(p => p.status === "published")
+  const getProducts = () => Array.isArray(window.LANAH_CATALOG?.products)
+    ? window.LANAH_CATALOG.products.filter(p => p.status === "published")
     : [];
 
   const optionsHtml = (selectedId = "") => {
@@ -69,7 +69,7 @@
     if (!dialog.open) dialog.showModal();
   };
 
-  window.OHMYSHOP_OPEN_REQUEST = openDialog;
+  window.LANAH_OPEN_REQUEST = openDialog;
 
   const collectPayload = () => {
     const products = getProducts();
@@ -94,7 +94,7 @@
 
   const showFallbackPreview = (payload, notice) => {
     const lines = [
-      `Hi ohmyshop, I'd like to enquire about:`,
+      `Hi Lanah Jewels, I'd like to enquire about:`,
       ...payload.items.map(i => `• ${i.name}${i.size ? ` (${i.size})` : ""} × ${i.quantity}`),
       payload.customDetails ? `Notes: ${payload.customDetails}` : "",
       `Name: ${payload.customerName}`,
@@ -103,10 +103,10 @@
     const message = lines.join("\n");
     const textarea = document.getElementById("prepared-message");
     if (textarea) textarea.value = message;
-    const email = window.OHMYSHOP_CONFIG?.businessEmail || "hello@ohmyshop.in";
+    const email = window.LANAH_CONFIG?.businessEmail || "hello@lanahjewels.in";
     const emailLink = document.getElementById("request-email");
-    if (emailLink) emailLink.href = `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent("ohmyshop Order Request")}&body=${encodeURIComponent(message)}`;
-    const wa = String(window.OHMYSHOP_CONFIG?.whatsappNumber || "").replace(/\D/g, "");
+    if (emailLink) emailLink.href = `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent("Lanah Jewels Order Request")}&body=${encodeURIComponent(message)}`;
+    const wa = String(window.LANAH_CONFIG?.whatsappNumber || "").replace(/\D/g, "");
     const waLink = document.getElementById("request-whatsapp");
     if (waLink) {
       if (wa.length >= 8) { waLink.href = `https://wa.me/${wa}?text=${encodeURIComponent(message)}`; waLink.hidden = false; }
@@ -158,7 +158,7 @@
       if (!/^\+?[\d\s\-()]{7,24}$/.test(payload.whatsapp)) { statusEl.classList.add("is-error"); statusEl.textContent = "Enter a valid WhatsApp number."; return; }
       if (payload.website.trim()) { document.getElementById("request-company").value = ""; statusEl.classList.add("is-error"); statusEl.textContent = "Unexpected field cleared. Please submit again."; return; }
 
-      const endpoint = window.OHMYSHOP_CONFIG?.requestsEndpoint || "";
+      const endpoint = window.LANAH_CONFIG?.requestsEndpoint || "";
       if (!endpoint) {
         showFallbackPreview(payload, "Prepared below — send via WhatsApp or email.");
         return;

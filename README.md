@@ -1,10 +1,11 @@
-# ohmyshop — Handpicked Statement Jewellery
+# Lanah Jewels — Anti-Tarnish Jewellery
 
-Minimal, editorial storefront and streamlined Admin Studio inspired by `D:/Vettiver`, designed specifically for **ohmyshop** statement jewellery.
+Minimal, editorial storefront and streamlined Admin Studio themed for **Lanah Jewels** (`@lanah.jewels`, Calicut, Kerala) — lightweight anti-tarnish stainless steel jewellery for daily wear.
 
 ## Design System
-- **Palette:** Warm Alabaster (`#FAF8F5`), Soft Stone (`#F1ECE4`), Deep Espresso (`#1E1815`), Muted Antique Bronze (`#8C6B4A`), Champagne highlight (`#EBD9BE`).
+- **Palette:** Warm Ivory Cream (`#FDF8F2`), Blush Champagne (`#F8E9D8`), Warm Sand (`#EFD9C1`), Cocoa Espresso (`#2C2117`), Burnished Gold (`#A37934`), Champagne Gold highlight (`#F3DFC1`).
 - **Typography (strictly 2 fonts):** `Cormorant Garamond` (display serif) and `Plus Jakarta Sans` (body & UI).
+- **Logo Assets:** `images/optimized/lanah-logo.svg` (full circular crest) and `images/optimized/lanah-mark.svg` (compact monogram + favicon).
 
 ## Local Development
 ```sh
@@ -27,7 +28,7 @@ Built strictly for **product handling** and **sales handling** — **no** invoic
 - **Reviews:** approve, reject, or delete customer-submitted stories.
 
 ## Deploy to Vercel (Ready Out of the Box)
-1. Push this repo to GitHub and import **`thefreelancers2026-arch/OHMYSHOP`** in [Vercel](https://vercel.com/new).
+1. Push this repo to GitHub and import your **Lanah Jewels** repository in [Vercel](https://vercel.com/new).
 2. Vercel auto-reads [`vercel.json`](vercel.json):
    - **Framework Preset:** Other (`null`)
    - **Build Command:** `npm run build`

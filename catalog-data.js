@@ -1,5 +1,5 @@
 // Generated from data/products.json — do not edit manually.
-window.OHMYSHOP_PRODUCTS = [
+window.LANAH_PRODUCTS = [
   {
     "id": "product-molten-hoops",
     "category": "earrings",

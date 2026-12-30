@@ -6,8 +6,11 @@ import { products as localProducts, type Product } from "./products"
 
 declare global {
   interface Window {
-    OHMYSHOP_CONFIG?: {
+    LANAH_CONFIG?: {
       brandName?: string
+      instagramHandle?: string
+      instagramUrl?: string
+      city?: string
       whatsappNumber?: string
       businessEmail?: string
       supabaseUrl?: string
@@ -18,7 +21,7 @@ declare global {
       reviewsEndpoint?: string
       feedbackEndpoint?: string
     }
-    OHMYSHOP_CATALOG?: {
+    LANAH_CATALOG?: {
       products: Product[]
       ready: Promise<void>
     }
@@ -61,14 +64,14 @@ function mountSections() {
   }
 
   const getCatalogue = async () => {
-    if (!window.OHMYSHOP_CATALOG) {
+    if (!window.LANAH_CATALOG) {
       await new Promise<void>(resolve => {
         const timer = setTimeout(resolve, 6000)
-        window.addEventListener("ohmyshop:catalog-initialized", () => { clearTimeout(timer); resolve() }, { once: true })
+        window.addEventListener("lanah:catalog-initialized", () => { clearTimeout(timer); resolve() }, { once: true })
       })
     }
-    await window.OHMYSHOP_CATALOG?.ready
-    return window.OHMYSHOP_CATALOG?.products ?? localProducts
+    await window.LANAH_CATALOG?.ready
+    return window.LANAH_CATALOG?.products ?? localProducts
   }
 
   near("product-showcase-root", async el => {
@@ -77,6 +80,14 @@ function mountSections() {
       getCatalogue()
     ])
     flushSync(() => createRoot(el).render(<ProductShowcase products={products} />))
+  })
+
+  near("stack-spread-root", async el => {
+    const [{ StackSpread }, products] = await Promise.all([
+      import("@/components/ui/stack-spread"),
+      getCatalogue()
+    ])
+    flushSync(() => createRoot(el).render(<StackSpread products={products} />))
   })
 
   near("bulk-order-root", async el => {
@@ -88,8 +99,8 @@ function mountSections() {
     flushSync(() =>
       createRoot(el).render(
         <AnimatedMarqueeHero
-          title={<>Wrapped with care.<br />Curated for your moment.</>}
-          description="Bridal trousseaus, bridesmaid boxes, festive return gifts, or a personal stack — tell us your occasion and we’ll put together an edit just for you."
+          title={<>Gift your loved ones<br />with everyday sparkle.</>}
+          description="Birthday surprises, bridesmaid pouches, festive return gifts, or a dainty everyday stack — tell us your occasion and we’ll wrap a Lanah edit just for you."
           ctaText="Start a curation"
           images={thumbs}
         />
@@ -105,8 +116,8 @@ function mountSections() {
     flushSync(() =>
       createRoot(el).render(
         <>
-          <LiveReviews endpoint={window.OHMYSHOP_CONFIG?.reviewsEndpoint} />
-          <FeedbackForm endpoint={window.OHMYSHOP_CONFIG?.feedbackEndpoint} />
+          <LiveReviews endpoint={window.LANAH_CONFIG?.reviewsEndpoint} />
+          <FeedbackForm endpoint={window.LANAH_CONFIG?.feedbackEndpoint} />
         </>
       )
     )

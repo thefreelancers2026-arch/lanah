@@ -1,9 +1,9 @@
-// ohmyshop storefront catalogue loader, filtering, search, quick-view & sharing.
+// Lanah Jewels storefront catalogue loader, filtering, search, quick-view & sharing.
 (() => {
   const CATEGORY_LABELS = {
     earrings: "Earrings",
     necklaces: "Necklaces & Chokers",
-    bangles: "Bangles & Bracelets",
+    bangles: "Bracelets & Bangles",
     rings: "Rings",
     bridal: "Bridal & Sets",
     hair: "Hair & Body Pieces"
@@ -15,7 +15,7 @@
     .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
   const state = {
-    products: Array.isArray(window.OHMYSHOP_PRODUCTS) ? window.OHMYSHOP_PRODUCTS : [],
+    products: Array.isArray(window.LANAH_PRODUCTS) ? window.LANAH_PRODUCTS : [],
     category: "all",
     query: "",
     activeProduct: null,
@@ -25,13 +25,13 @@
 
   let resolveReady;
   const ready = new Promise((res) => { resolveReady = res; });
-  window.OHMYSHOP_CATALOG = {
+  window.LANAH_CATALOG = {
     get products() { return state.products; },
     ready,
     categoryLabels: CATEGORY_LABELS,
     money
   };
-  window.dispatchEvent(new Event("ohmyshop:catalog-initialized"));
+  window.dispatchEvent(new Event("lanah:catalog-initialized"));
 
   const getMinPrice = (p) => {
     const sizes = Array.isArray(p.size_options) ? p.size_options : [];
@@ -50,7 +50,7 @@
       <button class="product-image" type="button" data-product-open="${esc(p.id)}" aria-label="View ${esc(p.name)}">
         <img src="${esc(p.thumbnail || p.image)}" data-full="${esc(p.image)}" alt="${esc(p.alt || p.name)}" width="1200" height="1200" loading="lazy" decoding="async">
       </button>
-      <div class="product-meta"><span>${esc(cat)}</span><span>Handpicked</span></div>
+      <div class="product-meta"><span>${esc(cat)}</span><span>Anti-tarnish</span></div>
       <h3><a href="pieces/${esc(p.id)}" data-product-open="${esc(p.id)}">${esc(p.name)}</a></h3>
       ${priceHtml}
       <p class="product-description">${esc(p.description)}</p>
@@ -142,7 +142,7 @@
     if (!dialog.open) dialog.showModal();
   };
 
-  window.OHMYSHOP_OPEN_PRODUCT = openProductDialog;
+  window.LANAH_OPEN_PRODUCT = openProductDialog;
 
   const shareLink = async (url, title, statusEl, fallbackEl, inputEl) => {
     try {
@@ -205,14 +205,14 @@
       const enquireBtn = e.target.closest("[data-enquire-id]");
       if (enquireBtn) {
         const p = state.products.find(x => x.id === enquireBtn.dataset.enquireId);
-        if (p && window.OHMYSHOP_OPEN_REQUEST) {
-          window.OHMYSHOP_OPEN_REQUEST({ productId: p.id, name: p.name });
+        if (p && window.LANAH_OPEN_REQUEST) {
+          window.LANAH_OPEN_REQUEST({ productId: p.id, name: p.name });
         }
         return;
       }
       const customBtn = e.target.closest("[data-enquire]");
-      if (customBtn && window.OHMYSHOP_OPEN_REQUEST) {
-        window.OHMYSHOP_OPEN_REQUEST({ productId: "custom", name: customBtn.dataset.enquire });
+      if (customBtn && window.LANAH_OPEN_REQUEST) {
+        window.LANAH_OPEN_REQUEST({ productId: "custom", name: customBtn.dataset.enquire });
       }
     });
 
@@ -225,8 +225,8 @@
         const p = state.activeProduct;
         const size = state.activeSize;
         dialog.close();
-        if (p && window.OHMYSHOP_OPEN_REQUEST) {
-          window.OHMYSHOP_OPEN_REQUEST({
+        if (p && window.LANAH_OPEN_REQUEST) {
+          window.LANAH_OPEN_REQUEST({
             productId: p.id,
             name: p.name,
             size: size?.label || "",
@@ -239,7 +239,7 @@
     document.getElementById("share-collection")?.addEventListener("click", () => {
       shareLink(
         location.origin + "/products",
-        "ohmyshop — Handpicked Statement Jewellery",
+        "Lanah Jewels — Anti-Tarnish Jewellery",
         document.getElementById("collection-share-status"),
         document.getElementById("collection-share-fallback"),
         document.getElementById("collection-share-url")
@@ -249,7 +249,7 @@
       if (!state.activeProduct) return;
       shareLink(
         `${location.origin}/pieces/${state.activeProduct.id}`,
-        `${state.activeProduct.name} | ohmyshop`,
+        `${state.activeProduct.name} | Lanah Jewels`,
         document.getElementById("product-share-status"),
         document.getElementById("product-share-fallback"),
         document.getElementById("product-share-url")
@@ -258,7 +258,7 @@
   };
 
   const loadRemote = async () => {
-    const endpoint = window.OHMYSHOP_CONFIG?.catalogEndpoint;
+    const endpoint = window.LANAH_CONFIG?.catalogEndpoint;
     if (!endpoint) return;
     try {
       const controller = new AbortController();
@@ -270,9 +270,9 @@
       const rows = Array.isArray(data) ? data : (Array.isArray(data?.products) ? data.products : []);
       if (rows.length > 0) {
         state.products = rows;
-        window.OHMYSHOP_PRODUCTS = rows;
+        window.LANAH_PRODUCTS = rows;
         applyFilters();
-        window.dispatchEvent(new Event("ohmyshop:catalog-updated"));
+        window.dispatchEvent(new Event("lanah:catalog-updated"));
       }
     } catch {
       // Keep local seed catalog silently.

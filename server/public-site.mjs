@@ -1,8 +1,10 @@
 export const PUBLIC_SITE = Object.freeze({
-  origin: "https://ohmyshop.in",
-  name: "ohmyshop",
-  tagline: "Handpicked Statement Jewellery",
-  email: "hello@ohmyshop.in"
+  origin: "https://lanahjewels.in",
+  name: "Lanah Jewels",
+  tagline: "Anti-Tarnish Jewellery",
+  email: "hello@lanahjewels.in",
+  instagram: "https://www.instagram.com/lanah.jewels/",
+  city: "Calicut, Kerala"
 })
 
 export function escapeHtml(value = "") {

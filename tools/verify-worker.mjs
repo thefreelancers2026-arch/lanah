@@ -16,24 +16,24 @@ assert.ok(validateFeedback({
 assert.ok(validateFeedback({ name: "Kavya", city: "", rating: 5, content: "Nice", consentToPublish: true }).error)
 
 // Route tests
-const healthRes = await worker.fetch(new Request("https://ohmyshop.in/api/health"), {})
+const healthRes = await worker.fetch(new Request("https://lanahjewels.in/api/health"), {})
 assert.equal(healthRes.status, 200)
 const health = await healthRes.json()
 assert.equal(health.ok, true)
 
-const cfgRes = await worker.fetch(new Request("https://ohmyshop.in/site-config.js"), { BUSINESS_EMAIL: "hello@ohmyshop.in" })
+const cfgRes = await worker.fetch(new Request("https://lanahjewels.in/site-config.js"), { BUSINESS_EMAIL: "hello@lanahjewels.in" })
 assert.equal(cfgRes.status, 200)
 const cfgText = await cfgRes.text()
-assert.ok(cfgText.includes("OHMYSHOP_CONFIG"))
+assert.ok(cfgText.includes("LANAH_CONFIG"))
 assert.ok(!cfgText.includes("SUPABASE_SERVER_KEY"))
 
-const sitemapRes = await worker.fetch(new Request("https://ohmyshop.in/sitemap.xml"), {})
+const sitemapRes = await worker.fetch(new Request("https://lanahjewels.in/sitemap.xml"), {})
 assert.equal(sitemapRes.status, 200)
 const xml = await sitemapRes.text()
 assert.ok(xml.includes("<urlset"))
 assert.ok(xml.includes("/products"))
 
-const unconfiguredReq = await worker.fetch(new Request("https://ohmyshop.in/api/requests", { method: "POST" }), {})
+const unconfiguredReq = await worker.fetch(new Request("https://lanahjewels.in/api/requests", { method: "POST" }), {})
 assert.equal(unconfiguredReq.status, 503)
 
 console.log("Worker validation & route verification passed!")

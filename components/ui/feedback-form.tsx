@@ -19,8 +19,8 @@ export function FeedbackForm({ endpoint = "" }: { endpoint?: string }) {
     const dialog = dialogRef.current
     if (!dialog) return
     const open = () => { setStatus(""); setError(false); if (!dialog.open) dialog.showModal() }
-    window.addEventListener("ohmyshop:add-feedback", open)
-    return () => { window.removeEventListener("ohmyshop:add-feedback", open); dialog.close() }
+    window.addEventListener("lanah:add-feedback", open)
+    return () => { window.removeEventListener("lanah:add-feedback", open); dialog.close() }
   }, [])
 
   const submit = async (e: FormEvent) => {
@@ -84,52 +84,52 @@ export function FeedbackForm({ endpoint = "" }: { endpoint?: string }) {
     <dialog
       ref={dialogRef}
       id="feedback-dialog"
-      className="oms-feedback-dialog"
+      className="lnj-feedback-dialog"
       aria-labelledby="feedback-dialog-title"
       onClick={e => { if (e.target === e.currentTarget) e.currentTarget.close() }}
     >
-      <button type="button" className="oms-feedback-close" aria-label="Close feedback" onClick={() => dialogRef.current?.close()}>
+      <button type="button" className="lnj-feedback-close" aria-label="Close feedback" onClick={() => dialogRef.current?.close()}>
         <X size={20} aria-hidden="true" />
       </button>
-      <div className="oms-feedback-heading">
+      <div className="lnj-feedback-heading">
         <h2 id="feedback-dialog-title">Share your story.</h2>
-        <p>Tell us how you styled your ohmyshop piece.</p>
+        <p>Tell us how you styled your Lanah Jewels piece.</p>
       </div>
-      <form className="oms-feedback-form" onSubmit={submit}>
+      <form className="lnj-feedback-form" onSubmit={submit}>
         <div aria-hidden="true" style={{ position: "absolute", width: 1, height: 1, overflow: "hidden", clipPath: "inset(50%)" }}>
           <label htmlFor="fb-web">Leave empty</label>
           <input id="fb-web" name="website" value={website} onChange={e => setWebsite(e.target.value)} tabIndex={-1} autoComplete="off" />
         </div>
-        <div className="oms-feedback-fields">
+        <div className="lnj-feedback-fields">
           <div>
             <label htmlFor="fb-name">Your name</label>
             <input id="fb-name" maxLength={80} required value={name} onChange={e => setName(e.target.value)} disabled={busy} />
           </div>
           <fieldset>
             <legend>Your rating</legend>
-            <div className="oms-rating-input">
+            <div className="lnj-rating-input">
               {[1, 2, 3, 4, 5].map(val => (
                 <label key={val} className={val <= rating ? "is-selected" : ""}>
                   <input type="radio" name="rating" value={val} checked={rating === val} onChange={() => setRating(val)} disabled={busy} />
                   <Star size={22} fill={val <= rating ? "currentColor" : "none"} strokeWidth={1.6} aria-hidden="true" />
-                  <span className="oms-sr">{val} stars</span>
+                  <span className="lnj-sr">{val} stars</span>
                 </label>
               ))}
             </div>
           </fieldset>
         </div>
         <label htmlFor="fb-city">Your city</label>
-        <input id="fb-city" maxLength={80} required value={city} onChange={e => setCity(e.target.value)} placeholder="e.g. Chennai, Bengaluru, Mumbai" disabled={busy} />
+        <input id="fb-city" maxLength={80} required value={city} onChange={e => setCity(e.target.value)} placeholder="e.g. Calicut, Kochi, Bengaluru" disabled={busy} />
         <label htmlFor="fb-content">Your note</label>
-        <textarea id="fb-content" maxLength={1200} required value={content} onChange={e => setContent(e.target.value)} placeholder="How was the finish, weight, and packaging?" disabled={busy} />
-        <label className="oms-feedback-consent">
+        <textarea id="fb-content" maxLength={1200} required value={content} onChange={e => setContent(e.target.value)} placeholder="How was the sparkle, comfort, and packaging?" disabled={busy} />
+        <label className="lnj-feedback-consent">
           <input type="checkbox" checked={consent} onChange={e => setConsent(e.target.checked)} disabled={busy} required />
           <span>I agree my name, city, rating, and note may be published after review.</span>
         </label>
-        <button type="submit" className="oms-primary-btn" disabled={busy}>
+        <button type="submit" className="lnj-primary-btn" disabled={busy}>
           {busy ? "Sending…" : "Submit review"}
         </button>
-        <p className={"oms-feedback-status" + (error ? " is-error" : "")} role="status" aria-live="polite">{status}</p>
+        <p className={"lnj-feedback-status" + (error ? " is-error" : "")} role="status" aria-live="polite">{status}</p>
       </form>
     </dialog>
   )

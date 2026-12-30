@@ -43,43 +43,43 @@ export function LiveReviews({ endpoint }: { endpoint?: string }) {
     return () => { mounted = false; clearTimeout(timer); controller.abort() }
   }, [endpoint])
 
-  const openFeedback = () => window.dispatchEvent(new CustomEvent("ohmyshop:add-feedback"))
+  const openFeedback = () => window.dispatchEvent(new CustomEvent("lanah:add-feedback"))
   const active = reviews[index % Math.max(1, reviews.length)]
 
   return (
-    <section className="oms-reviews" aria-labelledby="reviews-title">
-      <div className="oms-reviews-inner">
-        <div className="oms-reviews-intro">
-          <h2 id="reviews-title">Customer stories.</h2>
-          <p>Real notes shared by people wearing ohmyshop pieces. Every review is approved before it appears here.</p>
-          <button type="button" className="oms-primary-btn" onClick={openFeedback}>
+    <section className="lnj-reviews" aria-labelledby="reviews-title">
+      <div className="lnj-reviews-inner">
+        <div className="lnj-reviews-intro">
+          <h2 id="reviews-title">Customer love.</h2>
+          <p>Real notes shared by people wearing Lanah Jewels every day. Every review is approved before it appears here.</p>
+          <button type="button" className="lnj-primary-btn" onClick={openFeedback}>
             Share your experience
             <MessageSquareText size={16} strokeWidth={1.7} aria-hidden="true" />
           </button>
         </div>
 
-        <div className="oms-review-stage">
+        <div className="lnj-review-stage">
           {loading ? (
-            <div className="oms-review-empty" aria-busy="true">
-              <h3>Loading stories…</h3>
+            <div className="lnj-review-empty" aria-busy="true">
+              <h3>Loading reviews…</h3>
               <p>Fetching approved customer notes.</p>
             </div>
           ) : !active ? (
-            <div className="oms-review-empty">
+            <div className="lnj-review-empty">
               <MessageSquareText size={28} strokeWidth={1.5} aria-hidden="true" />
               <h3>Be the first to share.</h3>
-              <p>No reviews are published yet. If you’ve worn a piece from ohmyshop, we’d love to hear how it felt.</p>
+              <p>No reviews are published yet. If you’ve worn a piece from Lanah Jewels, we’d love to hear how it sparkles.</p>
             </div>
           ) : (
-            <article className="oms-review-card">
-              <div className="oms-review-top">
-                <div className="oms-stars" aria-label={`${active.rating} out of 5 stars`}>
+            <article className="lnj-review-card">
+              <div className="lnj-review-top">
+                <div className="lnj-stars" aria-label={`${active.rating} out of 5 stars`}>
                   {[1, 2, 3, 4, 5].map(n => (
                     <Star key={n} size={16} fill={n <= active.rating ? "currentColor" : "none"} strokeWidth={1.6} aria-hidden="true" />
                   ))}
                 </div>
                 {reviews.length > 1 && (
-                  <div className="oms-review-controls">
+                  <div className="lnj-review-controls">
                     <button type="button" aria-label="Previous review" onClick={() => setIndex(i => (i - 1 + reviews.length) % reviews.length)}>
                       <ChevronLeft size={16} />
                     </button>
@@ -91,7 +91,7 @@ export function LiveReviews({ endpoint }: { endpoint?: string }) {
                 )}
               </div>
               <blockquote>“{active.content}”</blockquote>
-              <div className="oms-review-meta">
+              <div className="lnj-review-meta">
                 <strong>{active.name}</strong>
                 {active.city ? <span>{active.city}</span> : null}
               </div>

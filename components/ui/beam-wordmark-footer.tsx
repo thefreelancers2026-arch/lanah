@@ -11,7 +11,8 @@ const DEFAULT_COLUMNS: FooterColumn[] = [
     links: [
       { label: "The collection", href: "products.html" },
       { label: "Our story", href: "#about" },
-      { label: "Customer stories", href: "#reviews" }
+      { label: "Customer love", href: "#reviews" },
+      { label: "Instagram @lanah.jewels", href: "https://www.instagram.com/lanah.jewels/" }
     ]
   },
   {
@@ -27,17 +28,17 @@ const DEFAULT_COLUMNS: FooterColumn[] = [
 ]
 
 export default function BeamWordmarkFooter({
-  wordmark = "OHMYSHOP",
-  company = "ohmyshop",
+  wordmark = "LANAH",
+  company = "Lanah Jewels",
   year = new Date().getFullYear(),
   columns = DEFAULT_COLUMNS,
   cut = 0.1,
-  background = "#181311",
-  ink = "#FAF8F5",
-  muted = "#C4B7A8",
-  accent = "#D6B78D",
-  wordTop = "#9B7B58",
-  wordFoot = "#2B221D",
+  background = "#211811",
+  ink = "#FDF8F2",
+  muted = "#D8C3A8",
+  accent = "#E8C98E",
+  wordTop = "#C89B49",
+  wordFoot = "#3B2B1C",
   fontSans = "'Cormorant Garamond', Georgia, serif",
   wordWeight = 600
 }: {
@@ -144,7 +145,7 @@ export default function BeamWordmarkFooter({
   const follow = (e: React.MouseEvent<HTMLAnchorElement>, href?: string) => {
     if (href === "#feedback-form") {
       e.preventDefault()
-      window.dispatchEvent(new CustomEvent("ohmyshop:add-feedback"))
+      window.dispatchEvent(new CustomEvent("lanah:add-feedback"))
     }
   }
 
@@ -178,10 +179,10 @@ export default function BeamWordmarkFooter({
       <div className="bwf-inner">
         <div className="bwf-col">
           <p className="bwf-label">© {year} {company}</p>
-          <p className="bwf-brand-line">Handpicked silhouettes.<br />Effortless presence.</p>
+          <p className="bwf-brand-line">Everyday sparkle.<br />Made to last.</p>
           <div className="bwf-credits">
-            <p>Curated statement jewellery · <b>Ships across India</b></p>
-            <p><a href="mailto:hello@ohmyshop.in">hello@ohmyshop.in</a></p>
+            <p>Anti-tarnish stainless steel · <b>Calicut, Kerala</b></p>
+            <p><a href="https://www.instagram.com/lanah.jewels/" target="_blank" rel="noopener noreferrer">@lanah.jewels</a> · <a href="mailto:hello@lanahjewels.in">hello@lanahjewels.in</a></p>
           </div>
         </div>
         {columns.map(col => (
@@ -190,7 +191,7 @@ export default function BeamWordmarkFooter({
             <ul className="bwf-links">
               {col.links.map(link => (
                 <li key={link.label}>
-                  <a className="bwf-link" href={link.href || "#"} onClick={e => follow(e, link.href)}>
+                  <a className="bwf-link" href={link.href || "#"} target={link.href?.startsWith("http") ? "_blank" : undefined} rel={link.href?.startsWith("http") ? "noopener noreferrer" : undefined} onClick={e => follow(e, link.href)}>
                     <span>{link.label}</span>
                   </a>
                 </li>
@@ -200,7 +201,7 @@ export default function BeamWordmarkFooter({
         ))}
       </div>
       <div className="bwf-word" style={{ height: size ? wordHeight(size, base, cut) : "22vw" }}>
-        <span className="oms-sr">{wordmark}</span>
+        <span className="lnj-sr">{wordmark}</span>
         <div className="bwf-word-box">
           <div ref={innerRef} className="bwf-word-in" aria-hidden="true">
             {letters.map((char, i) => (

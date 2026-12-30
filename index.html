@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FAF8F5">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 46' fill='none' stroke='%231E1815' stroke-width='2.4'%3E%3Cpath d='M20 4C11 4 6 12 6 23s5 19 14 19 14-8 14-19S29 4 20 4Z'/%3E%3Cpath d='M20 12l5 11-5 11-5-11 5-11Z'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#FDF8F2">
+  <link rel="icon" type="image/svg+xml" href="/images/optimized/lanah-mark.svg">
   <link rel="manifest" href="/manifest.json">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,8 +15,8 @@
     const root=document.documentElement,reduced=matchMedia('(prefers-reduced-motion: reduce)');
     if(location.hash||reduced.matches||performance.getEntriesByType('navigation')[0]?.type==='back_forward')return;
     root.classList.add('intro-pending');
-    window.OHMYSHOP_INTRO_FINISH=()=>{root.classList.remove('intro-pending');document.getElementById('brand-intro')?.remove()};
-    setTimeout(()=>{if(root.classList.contains('intro-pending')&&!document.querySelector('.pcp-root'))window.OHMYSHOP_INTRO_FINISH()},2200);
+    window.LANAH_INTRO_FINISH=()=>{root.classList.remove('intro-pending');document.getElementById('brand-intro')?.remove()};
+    setTimeout(()=>{if(root.classList.contains('intro-pending')&&!document.querySelector('.pcp-root'))window.LANAH_INTRO_FINISH()},2200);
   })();</script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="hero.css">
@@ -31,15 +31,15 @@
   <script src="script.js" defer></script>
   <script type="module" src="assets/react/sections.js"></script>
 <!-- SEO:START -->
-  <title>ohmyshop — Handpicked Statement Jewellery</title>
-  <meta name="description" content="Curated, limited-run statement jewellery — sculpted hoops, herringbone collars, pearl rings, bridal sets and hair pieces. Handpicked by ohmyshop.">
-  <link rel="canonical" href="https://ohmyshop.in/">
+  <title>Lanah Jewels — Anti-Tarnish Jewellery | Calicut, Kerala</title>
+  <meta name="description" content="Everyday sparkle from Lanah Jewels, Calicut. Lightweight, long-lasting anti-tarnish stainless steel rings, earrings, bracelets and necklaces made for daily wear.">
+  <link rel="canonical" href="https://lanahjewels.in/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="ohmyshop">
-  <meta property="og:title" content="ohmyshop — Handpicked Statement Jewellery">
-  <meta property="og:description" content="Curated, limited-run statement jewellery — sculpted hoops, herringbone collars, pearl rings, bridal sets and hair pieces.">
-  <meta property="og:url" content="https://ohmyshop.in/">
-  <meta property="og:image" content="https://ohmyshop.in/images/optimized/hero/hero-desktop.webp">
+  <meta property="og:site_name" content="Lanah Jewels">
+  <meta property="og:title" content="Lanah Jewels — Anti-Tarnish Jewellery">
+  <meta property="og:description" content="Everyday sparkle. Anti-tarnish stainless steel jewellery — lightweight, long lasting, affordable and aesthetic. Based in Calicut, Kerala.">
+  <meta property="og:url" content="https://lanahjewels.in/">
+  <meta property="og:image" content="https://lanahjewels.in/images/optimized/hero/hero-desktop.webp">
 <!-- SEO:END -->
 </head>
 <body class="hero-editorial">
@@ -48,13 +48,9 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="navbar">
     <div class="header-inner wrap">
-      <a class="hero-brand" href="#home" aria-label="ohmyshop home">
-        <svg class="hero-logo" viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
-          <path d="M20 4C11 4 6 12 6 23s5 19 14 19 14-8 14-19S29 4 20 4Z"/>
-          <path d="M20 12l5 11-5 11-5-11 5-11Z"/>
-          <circle cx="20" cy="23" r="1.8" fill="currentColor" stroke="none"/>
-        </svg>
-        <span aria-hidden="true">OHMYSHOP <span>STATEMENT JEWELLERY</span></span>
+      <a class="hero-brand" href="#home" aria-label="Lanah Jewels home">
+        <img class="hero-logo" src="images/optimized/lanah-mark.svg" alt="" width="42" height="42" aria-hidden="true">
+        <span aria-hidden="true">Lanah <span>JEWELS · ANTI-TARNISH</span></span>
       </a>
       <nav class="desktop-nav" aria-label="Main navigation">
         <a href="#home" class="is-active" aria-current="location">Home</a>
@@ -63,8 +59,8 @@
         <a href="#about">Our Story</a>
         <a href="#reviews">Reviews</a>
       </nav>
-      <a class="button button-small header-contact" href="mailto:hello@ohmyshop.in">Let’s talk
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      <a class="button button-small header-contact" href="https://www.instagram.com/lanah.jewels/" target="_blank" rel="noopener noreferrer">DM to order
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
       </a>
       <button class="menu-toggle" id="hamburger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation"><span></span><span></span></button>
     </div>
@@ -72,7 +68,7 @@
 
   <dialog class="mobile-menu" id="mobile-menu" aria-label="Navigation">
     <div class="mobile-menu-top">
-      <span class="menu-brand">OHMYSHOP<span>STATEMENT JEWELLERY</span></span>
+      <span class="menu-brand">Lanah<span>JEWELS · ANTI-TARNISH</span></span>
       <button class="icon-button" data-close-menu aria-label="Close navigation">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
       </button>
@@ -84,7 +80,7 @@
       <a href="#about">Our Story</a>
       <a href="#reviews">Reviews</a>
     </nav>
-    <p>Curated silhouettes. Quiet radiance.<br>Handpicked with care for every occasion.</p>
+    <p>Everyday sparkle. Anti-tarnish stainless steel.<br>Handpacked with love in Calicut, Kerala.</p>
   </dialog>
 
   <main id="main">
@@ -92,15 +88,15 @@
       <div class="hero-atmosphere">
         <picture>
           <source media="(max-width: 700px)" srcset="images/optimized/hero/hero-mobile.webp">
-          <img src="images/optimized/hero/hero-desktop.webp" alt="Sculptural gold cuff, baroque pearl earrings and ring resting on pale travertine stone" width="1600" height="900" fetchpriority="high">
+          <img src="images/optimized/hero/hero-desktop.webp" alt="Warm golden anti-tarnish cuff, pearl drop earrings and minimal ring resting on pale travertine stone" width="1600" height="900" fetchpriority="high">
         </picture>
       </div>
       <div class="hero-copy">
         <h1 id="hero-title">
-          <span class="headline-line"><span>Handpicked</span></span>
-          <span class="headline-line headline-light"><span>to stand apart.</span></span>
+          <span class="headline-line"><span>Everyday sparkle,</span></span>
+          <span class="headline-line headline-light"><span>made to last.</span></span>
         </h1>
-        <p class="hero-description">Limited-run statement jewellery chosen for silhouette, finish, and effortless presence. From sculptural everyday hoops to heirloom-inspired bridal sets.</p>
+        <p class="hero-description">Anti-tarnish stainless steel jewellery crafted for daily wear. Lightweight, affordable, and aesthetic pieces you can wear from morning chai to evening plans.</p>
         <div class="hero-actions">
           <a class="button hero-cta" href="products.html">Explore the collection
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
@@ -113,16 +109,16 @@
           <span>Discover the edit</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg>
         </a>
-        <span class="hero-tagline-bottom">Curated in small batches · WhatsApp ordering · Ships across India</span>
+        <span class="hero-tagline-bottom">Anti-tarnish stainless steel · @lanah.jewels · Calicut, Kerala</span>
       </div>
     </section>
 
-    <section id="products" class="oms-react product-showcase section" aria-labelledby="showcase-title">
+    <section id="products" class="lnj-react product-showcase section" aria-labelledby="showcase-title">
       <div id="product-showcase-root">
         <div class="wrap showcase-placeholder">
           <div>
-            <h2 id="showcase-title">Curated for the<br>moments you keep.</h2>
-            <p>Sculptural gold, luminous pearls, and heritage silhouettes chosen in small edits.</p>
+            <h2 id="showcase-title">Everyday pieces<br>you’ll reach for daily.</h2>
+            <p>Lightweight gold earrings, minimal rings, dainty bracelets, and timeless staples that stay shining.</p>
             <a class="button" href="products.html">View all pieces</a>
           </div>
           <div class="skeleton-surface placeholder-feature" aria-hidden="true"></div>
@@ -135,11 +131,21 @@
       </div>
     </section>
 
-    <section id="contact" class="oms-react bulk-order-section" aria-label="Gifting and occasion curation">
+    <div id="stack-spread-root" class="lnj-react">
+      <section class="section" style="background:var(--surface);text-align:center;padding-block:80px" aria-labelledby="lookbook-fallback-title">
+        <div class="wrap">
+          <h2 id="lookbook-fallback-title">Sparkle <em>That</em> Stays.</h2>
+          <p style="max-width:420px;margin:14px auto 22px">Anti-tarnish stainless steel pieces made to mix, stack, and wear every single day.</p>
+          <a class="button" href="products.html">Explore all pieces</a>
+        </div>
+      </section>
+    </div>
+
+    <section id="contact" class="lnj-react bulk-order-section" aria-label="Gifting and occasion curation">
       <div id="bulk-order-root">
         <div class="wrap section" style="text-align:center">
-          <h2>Wrapped with care.<br>Curated for your moment.</h2>
-          <p style="max-width:520px;margin:16px auto 24px">Bridal trousseaus, bridesmaid boxes, festive return gifts, or a personal stack — tell us your occasion and we’ll put together an edit just for you.</p>
+          <h2>Gift your loved ones<br>with everyday sparkle.</h2>
+          <p style="max-width:520px;margin:16px auto 24px">Birthday surprises, bridesmaid pouches, festive return gifts, or a dainty everyday stack — tell us your occasion and we’ll wrap a Lanah edit just for you.</p>
           <button type="button" class="button" data-bulk-enquiry>Start a curation</button>
         </div>
       </div>
@@ -148,8 +154,8 @@
     <section class="craft-journey section" id="about" aria-labelledby="story-title">
       <div class="wrap">
         <header class="craft-intro" data-reveal>
-          <h2 id="story-title">From first look<br>to your <span>jewellery box.</span></h2>
-          <p>We don’t stock endless aisles. Every piece at ohmyshop is individually chosen for weight, polish, and lasting silhouette—so whatever you pick feels unmistakably yours.</p>
+          <h2 id="story-title">Packed with care<br>from <span>Calicut to you.</span></h2>
+          <p>Every piece at Lanah Jewels is chosen to be lightweight, skin-friendly, and anti-tarnish—bringing affordable luxury and quiet sparkle to your everyday routine.</p>
         </header>
         <div class="craft-flow">
           <svg class="craft-ribbon" viewBox="0 0 1200 2500" preserveAspectRatio="none" aria-hidden="true">
@@ -157,39 +163,39 @@
           </svg>
           <ol class="craft-stages">
             <li class="craft-stage">
-              <div class="craft-photo"><img src="images/optimized/story/story-01-curate.webp" alt="Jewellery sketches, raw stones, baroque pearls and brass calipers on cream linen" width="1200" height="800" loading="lazy" decoding="async"></div>
-              <div class="craft-stage-copy" data-reveal><span class="craft-step">01</span><h3>The Eye</h3><p>Each edit begins with moodboards, silhouettes, and natural stone pairings—filtering hundreds of designs down to the rare few.</p></div>
+              <div class="craft-photo"><img src="images/optimized/story/story-01-curate.webp" alt="Jewellery moodboard, stones, pearls and fine gold pieces on warm linen" width="1200" height="800" loading="lazy" decoding="async"></div>
+              <div class="craft-stage-copy" data-reveal><span class="craft-step">01</span><h3>Curated for Daily Wear</h3><p>Minimal rings, heart earrings, dainty bracelets, and layered necklaces chosen to match effortlessly with everything you wear.</p></div>
             </li>
             <li class="craft-stage">
-              <div class="craft-photo"><img src="images/optimized/story/story-02-select.webp" alt="Hands inspecting sculptural gold statement earrings on a pale velvet tray" width="1200" height="800" loading="lazy" decoding="async"></div>
-              <div class="craft-stage-copy" data-reveal><span class="craft-step">02</span><h3>Hand-Selected</h3><p>Every clasp, hinge, pearl lustre, and gold tone is checked in natural daylight before earning a place in our collection.</p></div>
+              <div class="craft-photo"><img src="images/optimized/story/story-02-select.webp" alt="Hands inspecting anti-tarnish gold earrings on a soft velvet tray" width="1200" height="800" loading="lazy" decoding="async"></div>
+              <div class="craft-stage-copy" data-reveal><span class="craft-step">02</span><h3>Anti-Tarnish Stainless Steel</h3><p>Every clasp, hoop, and gold finish is hand-checked for smoothness, lightweight comfort, and long-lasting everyday shine.</p></div>
             </li>
             <li class="craft-stage">
-              <div class="craft-photo"><img src="images/optimized/story/story-03-finish.webp" alt="Artisan polishing a gold statement choker necklace with an ivory cloth" width="1200" height="800" loading="lazy" decoding="async"></div>
-              <div class="craft-stage-copy" data-reveal><span class="craft-step">03</span><h3>Inspected &amp; Finished</h3><p>Before dispatch, pieces are gently buffed, comfort-checked, and paired with care notes so they stay radiant season after season.</p></div>
+              <div class="craft-photo"><img src="images/optimized/story/story-03-finish.webp" alt="Polishing a gold necklace with a soft ivory cloth" width="1200" height="800" loading="lazy" decoding="async"></div>
+              <div class="craft-stage-copy" data-reveal><span class="craft-step">03</span><h3>Inspected &amp; Care-Ready</h3><p>Before dispatch, every order is gently buffed and checked so it arrives sparkling—along with simple care tips to keep it gleaming.</p></div>
             </li>
             <li class="craft-stage">
-              <div class="craft-photo"><img src="images/optimized/story/story-04-pack.webp" alt="Hands tying an espresso satin ribbon around an alabaster linen jewellery box" width="1200" height="800" loading="lazy" decoding="async"></div>
-              <div class="craft-stage-copy" data-reveal><span class="craft-step">04</span><h3>Gift-Ready Packaging</h3><p>Nestled inside soft tissue and a minimalist linen box finished with espresso ribbon—ready to gift or keep right out of the parcel.</p></div>
+              <div class="craft-photo"><img src="images/optimized/story/story-04-pack.webp" alt="Gift-ready gold jewellery packaging prepared with delicate care" width="1200" height="800" loading="lazy" decoding="async"></div>
+              <div class="craft-stage-copy" data-reveal><span class="craft-step">04</span><h3>Gift-Ready Packaging</h3><p>Carefully tucked into aesthetic kraft envelopes and soft pouches—ready to gift your loved ones or unbox as a treat for yourself.</p></div>
             </li>
             <li class="craft-stage">
               <div class="craft-photo"><img src="images/optimized/story/story-05-deliver.webp" alt="Hands receiving a minimal cream jewellery parcel tied with cotton twine" width="1200" height="800" loading="lazy" decoding="async"></div>
-              <div class="craft-stage-copy" data-reveal><span class="craft-step">05</span><h3>Delivered to You</h3><p>Confirmed personally on WhatsApp and dispatched carefully across India straight to your doorstep.</p></div>
+              <div class="craft-stage-copy" data-reveal><span class="craft-step">05</span><h3>Dispatched from Calicut</h3><p>Orders are confirmed personally via DM or WhatsApp and dispatched straight from Calicut, Kerala across India.</p></div>
             </li>
           </ol>
         </div>
         <div class="craft-closing">
-          <p>Fewer pieces. Chosen with intention.</p>
+          <p>Lightweight. Long lasting. Affordable sparkle.</p>
           <a href="products.html">Browse the full edit →</a>
         </div>
       </div>
     </section>
 
     <section id="reviews" aria-label="Customer stories">
-      <div id="testimonials-root" class="oms-react">
+      <div id="testimonials-root" class="lnj-react">
         <div class="section wrap">
-          <h2>Customer stories.</h2>
-          <p role="status">Loading customer stories…</p>
+          <h2>Customer love.</h2>
+          <p role="status">Loading customer reviews…</p>
           <div class="review-skeleton" aria-hidden="true">
             <div class="skeleton-line skeleton-title"></div>
             <div class="skeleton-line"></div>
@@ -202,30 +208,30 @@
     <section class="questions section wrap" aria-labelledby="questions-title">
       <div class="questions-intro">
         <h2 id="questions-title">Good to know.</h2>
-        <p>A few helpful notes before you choose your piece.</p>
+        <p>Quick answers on anti-tarnish care, orders, and shipping from Calicut.</p>
       </div>
       <div class="question-list">
-        <details><summary>How do I place an order?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Browse the collection, select your piece (and size if available), then tap Order now. Leave your name and WhatsApp number—we’ll confirm stock and delivery personally before any payment.</p></div></details>
-        <details><summary>When do I pay?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>No payment is collected on this website. Once we confirm your order details on WhatsApp, we’ll share UPI or bank transfer details.</p></div></details>
-        <details><summary>Can I curate gift boxes or wedding trousseaus?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Yes. Tap “Start a curation” to pick multiple pieces or share notes about bridal trousseaus, bridesmaid gift boxes, festive return gifts, or a styled stack.</p></div></details>
-        <details><summary>How should I care for statement jewellery?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Keep pieces dry and apply perfume or hairspray before wearing. Wipe gently with a soft dry cloth and store separately inside your ohmyshop box or pouch.</p></div></details>
-        <details><summary>Do you ship across India?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Yes—share your city and PIN code during WhatsApp confirmation and we’ll confirm shipping timelines and charges.</p></div></details>
-        <details><summary>Are prices final on the website?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Each listing displays our current guide price in INR (₹). Any bespoke adjustments or shipping fees are clearly confirmed on WhatsApp before payment.</p></div></details>
+        <details><summary>How do I place an order?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Browse our collection, select your favourite piece (and size if available), then tap Order now. You can send your request here or DM us directly on Instagram at @lanah.jewels—we’ll confirm availability and shipping before any payment.</p></div></details>
+        <details><summary>Is Lanah Jewels really anti-tarnish?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Yes. Our everyday pieces are crafted on stainless steel bases designed to resist everyday tarnish, stay lightweight on the skin, and keep their warm gold glow longer with simple care.</p></div></details>
+        <details><summary>When do I pay?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>No payment is collected on this website. Once we confirm your pieces on WhatsApp or Instagram DM, we’ll share UPI or bank transfer details.</p></div></details>
+        <details><summary>Can I order gift wraps or curated sets?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Yes. Tap “Start a curation” to pick multiple pieces or share details for birthdays, bridesmaid gifts, return gifts, or a personal everyday stack.</p></div></details>
+        <details><summary>How should I care for my jewellery?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Wipe gently with a soft dry cloth after wearing, avoid direct spray of harsh perfumes or sanitizers, and store pieces separately in your Lanah Jewels pouch or box.</p></div></details>
+        <details><summary>Do you ship outside Calicut?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Yes—we dispatch from Calicut, Kerala across India. Share your city and PIN code when confirming your order and we’ll share shipping timelines and charges.</p></div></details>
       </div>
     </section>
   </main>
 
-  <div id="footer-root" class="oms-react">
+  <div id="footer-root" class="lnj-react">
     <footer class="site-footer">
       <div class="wrap">
         <div class="footer-top">
-          <p>Handpicked silhouettes.<br>Effortless presence.</p>
-          <a class="text-link" style="color:#FAF8F5" href="#home">Back to top ↑</a>
+          <p>Everyday sparkle.<br>Made to last.</p>
+          <a class="text-link" style="color:#FDF8F2" href="#home">Back to top ↑</a>
         </div>
-        <a class="footer-wordmark" href="#home" aria-label="ohmyshop home">OHMYSHOP</a>
+        <a class="footer-wordmark" href="#home" aria-label="Lanah Jewels home">LANAH</a>
         <div class="footer-bottom">
-          <span>© <span id="year">2026</span> ohmyshop</span>
-          <span>Handpicked Statement Jewellery</span>
+          <span>© <span id="year">2026</span> Lanah Jewels</span>
+          <span>Anti-Tarnish Jewellery · Calicut, Kerala</span>
           <a href="legal.html">Privacy &amp; customer information</a>
         </div>
       </div>
@@ -245,7 +251,7 @@
           <span class="dialog-price" id="dialog-price"></span>
           <div class="inline-size-buttons" id="dialog-sizes" role="group" aria-label="Choose size"></div>
         </div>
-        <p class="dialog-sample-note" id="dialog-sample-note" hidden>Guide price — confirm final availability on WhatsApp.</p>
+        <p class="dialog-sample-note" id="dialog-sample-note" hidden>Guide price — confirm final availability on WhatsApp or Instagram DM.</p>
         <details class="dialog-more" open><summary>About this piece</summary><p id="dialog-description"></p></details>
         <button class="button" id="dialog-enquire" type="button">Order now</button>
       </div>
@@ -256,7 +262,7 @@
     <button type="button" class="bulk-enquiry-close" aria-label="Close request">×</button>
     <form class="enquiry-form request-form" id="enquiry-form">
       <h3 id="bulk-enquiry-title">Let’s reserve your piece.</h3>
-      <p class="request-intro" id="request-intro">We’ll confirm availability and shipping on WhatsApp. No payment now.</p>
+      <p class="request-intro" id="request-intro">We’ll confirm availability and shipping on WhatsApp or DM. No payment now.</p>
       <p class="request-availability" id="request-availability" role="status" hidden></p>
       <fieldset id="request-fields">
         <legend class="sr-only">Your request and contact details</legend>
@@ -264,7 +270,7 @@
         <button class="text-link request-add" type="button" id="request-add">+ Add another piece</button>
         <div class="request-custom-details" id="request-custom-details" hidden>
           <label for="request-custom-message">Tell us about your occasion or gift curation</label>
-          <textarea id="request-custom-message" name="customDetails" rows="3" maxlength="1500" placeholder="Occasion, number of boxes or sets, preferred tones, budget, or event date"></textarea>
+          <textarea id="request-custom-message" name="customDetails" rows="3" maxlength="1500" placeholder="Occasion, number of pieces or gift envelopes, preferred styles, budget, or event date"></textarea>
         </div>
         <div class="request-contact-grid">
           <div><label for="request-name">Your name</label><input id="request-name" name="customerName" autocomplete="name" maxlength="80" required></div>
@@ -280,7 +286,7 @@
         <textarea id="prepared-message" rows="6" readonly></textarea>
         <div class="request-preview-actions">
           <a class="text-link" id="request-whatsapp" target="_blank" rel="noopener noreferrer" hidden>Open WhatsApp →</a>
-          <a class="text-link" id="request-email" href="mailto:hello@ohmyshop.in">Open email app →</a>
+          <a class="text-link" id="request-email" href="mailto:hello@lanahjewels.in">Open email app →</a>
           <button class="text-link" type="button" id="copy-enquiry">Copy request</button>
         </div>
         <p id="copy-status" role="status" aria-live="polite"></p>

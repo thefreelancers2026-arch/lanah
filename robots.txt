@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /admin.html
-Sitemap: https://ohmyshop.in/sitemap.xml
+Sitemap: https://lanahjewels.in/sitemap.xml

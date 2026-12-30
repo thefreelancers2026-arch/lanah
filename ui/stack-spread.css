@@ -1,0 +1,264 @@
+/* Lanah Jewels — Scroll-scattering jewellery lookbook (StackSpread)
+   Dedicated classes keep styling predictable alongside the editorial stylesheet. */
+.lnj-spread-section {
+  position: relative;
+  width: 100%;
+  background: var(--surface, #F8E9D8);
+  color: var(--ink, #2C2117);
+  overflow: visible;
+}
+
+.lnj-spread-sticky {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100dvh;
+  min-height: 540px;
+  overflow: hidden;
+  display: block;
+}
+
+.lnj-spread-ambient {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 56% 44% at 50% 50%, rgba(255, 246, 236, 0.72), transparent 72%),
+    radial-gradient(circle 42vw at 18% 22%, rgba(212, 169, 86, 0.1), transparent 68%),
+    radial-gradient(circle 42vw at 84% 78%, rgba(212, 169, 86, 0.08), transparent 70%);
+}
+
+.lnj-spread-copy {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.lnj-spread-kicker {
+  font-family: var(--font-body, 'Plus Jakarta Sans', system-ui, sans-serif);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--accent, #A37934);
+  margin: 0 0 12px;
+}
+
+.lnj-spread-copy h2 {
+  font-family: var(--font-display, 'Cormorant Garamond', Georgia, serif);
+  font-size: clamp(42px, 5.2vw, 76px);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  color: var(--ink, #2C2117);
+  margin: 0;
+  max-width: 14ch;
+  text-wrap: balance;
+}
+
+.lnj-spread-copy h2 .lnj-spread-mid {
+  color: var(--accent, #A37934);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.lnj-spread-sub {
+  margin: 16px auto 0;
+  max-width: 38ch;
+  font-family: var(--font-body, 'Plus Jakarta Sans', system-ui, sans-serif);
+  font-size: clamp(14px, 1.15vw, 16px);
+  line-height: 1.65;
+  color: var(--body, #5C4A3A);
+}
+
+.lnj-spread-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--ink, #2C2117);
+  color: var(--canvas, #FDF8F2);
+  font-family: var(--font-body, 'Plus Jakarta Sans', system-ui, sans-serif);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  pointer-events: auto;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.lnj-spread-cta:hover {
+  background: var(--umber, #433223);
+  transform: translateY(-1px);
+}
+
+.lnj-spread-cta:focus-visible {
+  outline: 3px solid var(--accent, #A37934);
+  outline-offset: 4px;
+}
+
+.lnj-spread-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.lnj-spread-card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  will-change: transform;
+  display: block;
+  text-decoration: none;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.lnj-spread-card:focus-visible {
+  outline: 3px solid var(--accent, #A37934);
+  outline-offset: 4px;
+  border-radius: 14px;
+}
+
+.lnj-spread-face {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--canvas, #FDF8F2);
+  border: 1px solid rgba(163, 121, 52, 0.22);
+  box-shadow: 0 18px 42px rgba(44, 33, 23, 0.14);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.lnj-spread-card:hover .lnj-spread-face {
+  border-color: rgba(163, 121, 52, 0.55);
+  box-shadow: 0 24px 52px rgba(44, 33, 23, 0.2);
+}
+
+.lnj-spread-face img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lnj-spread-card:hover .lnj-spread-face img {
+  transform: scale(1.05);
+}
+
+.lnj-spread-label {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(253, 248, 242, 0.9);
+  backdrop-filter: blur(6px);
+  color: var(--ink, #2C2117);
+  font-family: var(--font-body, 'Plus Jakarta Sans', system-ui, sans-serif);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.lnj-spread-card:hover .lnj-spread-label,
+.lnj-spread-card:focus-visible .lnj-spread-label {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.lnj-spread-hint {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: max(22px, 3dvh);
+  z-index: 20;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent, #A37934);
+  font-family: var(--font-body, 'Plus Jakarta Sans', system-ui, sans-serif);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.lnj-spread-hint svg {
+  animation: lnj-spread-bounce 1.8s ease-in-out infinite;
+}
+
+@keyframes lnj-spread-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(5px); }
+}
+
+@media (max-width: 767px) {
+  .lnj-spread-sticky {
+    min-height: 560px;
+  }
+  .lnj-spread-copy {
+    padding: 0 20px;
+  }
+  .lnj-spread-kicker {
+    font-size: 10px;
+    margin-bottom: 6px;
+  }
+  .lnj-spread-copy h2 {
+    font-size: clamp(32px, 8.8vw, 44px);
+    line-height: 1;
+  }
+  .lnj-spread-sub {
+    margin-top: 8px;
+    font-size: 13px;
+    line-height: 1.45;
+    max-width: 30ch;
+  }
+  .lnj-spread-cta {
+    margin-top: 10px;
+    min-height: 40px;
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+  .lnj-spread-face {
+    border-radius: 10px;
+    box-shadow: 0 10px 24px rgba(44, 33, 23, 0.14);
+  }
+  .lnj-spread-label {
+    display: none;
+  }
+  .lnj-spread-hint {
+    bottom: 20px;
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lnj-spread-hint svg {
+    animation: none;
+  }
+}

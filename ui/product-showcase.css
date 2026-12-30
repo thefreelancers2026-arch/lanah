@@ -5,8 +5,8 @@
 .showcase-intro h2{font:500 clamp(40px,4.4vw,66px)/1.04 var(--font-display);letter-spacing:-.025em;color:var(--ink)}
 .showcase-intro>p{max-width:520px;font-size:16px;line-height:1.75;color:var(--body)}
 .showcase-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.showcase-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 24px;border-radius:6px;background:#1E1815;color:#FAF8F5;font-size:13px;font-weight:600;transition:background .2s}
-.showcase-cta:hover{background:#3A2F29}
+.showcase-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 24px;border-radius:6px;background:#2C2117;color:#FDF8F2;font-size:13px;font-weight:600;transition:background .2s}
+.showcase-cta:hover{background:#433223}
 .showcase-viewport{overflow:hidden;touch-action:pan-y pinch-zoom;min-width:0}
 .showcase-main{grid-column:span 2}
 .showcase-track{display:flex;backface-visibility:hidden;margin-left:-16px}
@@ -19,9 +19,9 @@
 .showcase-details{grid-column:span 2;width:100%;max-width:410px;justify-self:center}
 .showcase-thumb-viewport{position:relative;mask-image:linear-gradient(to right,transparent,#000 56px,#000 calc(100% - 56px),transparent)}
 .showcase-thumb-slide{flex:0 0 25%;min-width:0;padding:4px 0 4px 12px}
-.showcase-thumb{position:relative;width:100%;height:112px;display:flex;justify-content:center;align-items:center;border:1px solid #D8CEC1;border-radius:12px;background:#FAF8F5;cursor:pointer;padding:6px;transition:border-color .25s,background .25s}
+.showcase-thumb{position:relative;width:100%;height:112px;display:flex;justify-content:center;align-items:center;border:1px solid #E2CEB4;border-radius:12px;background:#FDF8F2;cursor:pointer;padding:6px;transition:border-color .25s,background .25s}
 .showcase-thumb img{width:100%;height:100%;object-fit:cover;border-radius:8px;transition:transform .35s var(--ease)}
-.showcase-thumb[aria-pressed=true]{border-color:#1E1815;background:#F1ECE4}
+.showcase-thumb[aria-pressed=true]{border-color:#A37934;background:#F8E9D8}
 .showcase-thumb[aria-pressed=true] img{transform:scale(1.03)}
 .showcase-detail-slide{flex:0 0 100%;min-width:0;padding:0 16px}
 .showcase-detail-slide h3{font:500 32px/1.15 var(--font-display);margin-bottom:6px;color:var(--ink)}

@@ -1,5 +1,5 @@
 {
-  "name": "ohmyshop",
+  "name": "lanah-jewels",
   "main": "server/worker.mjs",
   "compatibility_date": "2026-10-19",
   "assets": {
@@ -20,7 +20,7 @@
     "ENABLE_SUBMISSIONS": "false",
     "ENABLE_NOTIFICATIONS": "false",
     "ENABLE_EDGE_RATE_LIMIT": "false",
-    "BUSINESS_EMAIL": "hello@ohmyshop.in",
+    "BUSINESS_EMAIL": "hello@lanahjewels.in",
     "WHATSAPP_NUMBER": ""
   },
   "ratelimits": [

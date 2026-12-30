@@ -86,8 +86,8 @@ export function ProductShowcase({ products = localProducts }: { products?: Produ
     <div ref={section} className="showcase-inner" onPointerDownCapture={() => stopForInteraction()}>
       <div className="showcase-top">
         <div className="showcase-intro">
-          <h2 id="showcase-title">Curated for the <br />moments you keep.</h2>
-          <p>Limited-run statement jewellery chosen for tactile finish, graceful weight, and quiet confidence.</p>
+          <h2 id="showcase-title">Everyday pieces <br />you’ll reach for daily.</h2>
+          <p>Lightweight, skin-friendly anti-tarnish stainless steel jewellery designed to keep its warm gold sparkle day after day.</p>
           <div className="showcase-actions">
             <a className="showcase-cta" href="products.html">
               View all pieces
@@ -100,7 +100,7 @@ export function ProductShowcase({ products = localProducts }: { products?: Produ
           plugins={[autoplay]}
           opts={{ loop: true, duration: reduced ? 0 : 25 }}
           className="showcase-main showcase-viewport"
-          aria-label="Featured statement jewellery"
+          aria-label="Featured anti-tarnish jewellery"
           tabIndex={0}
           onKeyDownCapture={e => {
             if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
